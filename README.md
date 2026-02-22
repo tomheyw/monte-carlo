@@ -14,4 +14,11 @@ Fast Monte Carlo simulation in Python and C++ (with parallelism).
 
 Run `main.py` to benchmark all implementations.
 
+## Performance Comparison
 
+| Implementation       | Time (seconds) |
+|----------------------|----------------|
+| **NumPy**            | 9.57           |
+| **C++**              | 3.51           |
+| **Numba**            | 0.80           |
+| **C++ with OpenMP**  | 0.37           |
