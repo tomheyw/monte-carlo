@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Initialize git repo, commit, create public GitHub repo, set remote",
+			"type": "shell",
+			"command": "git init && git add . && git commit -m \"Initial commit: fast Monte Carlo simulation\" && gh repo create tomheyw/monte-carlo --public --source=. --remote=origin && git remote set-url origin https://github.com/tomheyw/monte-carlo.git",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
